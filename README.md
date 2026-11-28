@@ -29,9 +29,9 @@ Deep into native mobile & bridge-building — currently scaling Android architec
 
 ### 🆕 Latest episodes
 <!-- PODCAST_LATEST:START -->
+- [¿Sigue alguien programando a mano? 🤖 - @Welcometolasecta 02x12 #048](https://www.youtube.com/watch?v=BQbxkACIO0s)
+- [La IA resuelve Riemann y Google vuelve - @Welcometolasecta 02x11 #047](https://www.youtube.com/watch?v=Ned8BMZ-9m4)
 - [Jensen deja NVIDIA, Anthropic sale a bolsa y un cohete atrapado al vuelo ⚡ Mini episodio #046](https://www.youtube.com/watch?v=GLJ6yOKj8p0)
-- [GPT-6.2 decepciona y Jensen dimite 😱 - @Welcometolasecta 02x10 #046](https://www.youtube.com/watch?v=cfxeNeGZpuQ)
-- [¿Una espía china tras Jensen Huang? 🕵️ - @Welcometolasecta 02x09 #045](https://www.youtube.com/watch?v=yAoVlu2icbU)
 <!-- PODCAST_LATEST:END -->
 
 ## 🐍 GitHub Activity

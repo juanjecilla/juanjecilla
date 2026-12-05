@@ -29,9 +29,9 @@ Deep into native mobile & bridge-building — currently scaling Android architec
 
 ### 🆕 Latest episodes
 <!-- PODCAST_LATEST:START -->
+- [¿Pagas de más por la IA? Revolut recortó un 90% 💸 - @Welcometolasecta 02x13 #049](https://www.youtube.com/watch?v=IhMd5izBNqg)
 - [¿Sigue alguien programando a mano? 🤖 - @Welcometolasecta 02x12 #048](https://www.youtube.com/watch?v=BQbxkACIO0s)
 - [La IA resuelve Riemann y Google vuelve - @Welcometolasecta 02x11 #047](https://www.youtube.com/watch?v=Ned8BMZ-9m4)
-- [Jensen deja NVIDIA, Anthropic sale a bolsa y un cohete atrapado al vuelo ⚡ Mini episodio #046](https://www.youtube.com/watch?v=GLJ6yOKj8p0)
 <!-- PODCAST_LATEST:END -->
 
 ## 🐍 GitHub Activity

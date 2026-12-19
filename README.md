@@ -29,9 +29,9 @@ Deep into native mobile & bridge-building — currently scaling Android architec
 
 ### 🆕 Latest episodes
 <!-- PODCAST_LATEST:START -->
+- [La IA que lee tu texto pixelado: llega Astra 6.3 🔥 - @Welcometolasecta 02x15 #051](https://www.youtube.com/watch?v=fKUyO3woYRM)
 - [Lo que nadie te cuenta de organizar eventos tech 😱 - @Welcometolasecta 02x14 #050](https://www.youtube.com/watch?v=RUGTfR6A0ws)
 - [¿Pagas de más por la IA? Revolut recortó un 90% 💸 - @Welcometolasecta 02x13 #049](https://www.youtube.com/watch?v=IhMd5izBNqg)
-- [¿Sigue alguien programando a mano? 🤖 - @Welcometolasecta 02x12 #048](https://www.youtube.com/watch?v=BQbxkACIO0s)
 <!-- PODCAST_LATEST:END -->
 
 ## 🐍 GitHub Activity

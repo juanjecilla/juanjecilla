@@ -29,9 +29,9 @@ Deep into native mobile & bridge-building — currently scaling Android architec
 
 ### 🆕 Latest episodes
 <!-- PODCAST_LATEST:START -->
-- [La IA que lee tu texto pixelado: llega Astra 6.3 🔥 - @Welcometolasecta 02x15 #051](https://www.youtube.com/watch?v=fKUyO3woYRM)
-- [Lo que nadie te cuenta de organizar eventos tech 😱 - @Welcometolasecta 02x14 #050](https://www.youtube.com/watch?v=RUGTfR6A0ws)
-- [¿Pagas de más por la IA? Revolut recortó un 90% 💸 - @Welcometolasecta 02x13 #049](https://www.youtube.com/watch?v=IhMd5izBNqg)
+- [Google cierra Workspace a los agentes de fuera 🎄 Y el lío de Gemini Helium](https://www.youtube.com/watch?v=GQ0Mc-UAIE0)
+- [Claude Opus 5.6 y el veto de Anthropic a investigar la IA 🎄](https://www.youtube.com/watch?v=H90MnGLHS2o)
+- [Los agentes de IA que se fueron de boda 🎄 Especial de Navidad de La Secta](https://www.youtube.com/watch?v=Idimkw9LPA0)
 <!-- PODCAST_LATEST:END -->
 
 ## 🐍 GitHub Activity
